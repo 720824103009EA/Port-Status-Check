@@ -1,0 +1,17 @@
+============================================================
+            PORT STATUS CHECKER - SCAN REPORT
+============================================================
+Scan Time : 2026-05-24 10:32:15
+Target    : scanme.nmap.org  (45.33.32.156)
+Ports     : 6 scanned
+------------------------------------------------------------
+Port    Service       Status      Time(ms)  Banner
+------------------------------------------------------------
+21      FTP           CLOSED      18.42
+22      SSH           OPEN        46.10     SSH-2.0-OpenSSH_6.6.1p1
+23      Telnet        CLOSED      19.05
+80      HTTP          OPEN        48.77     HTTP/1.0 200 OK
+443     HTTPS         CLOSED      21.14
+8080    HTTP-Alt      FILTERED    2000.00
+------------------------------------------------------------
+Summary: 2 open / 6 scanned

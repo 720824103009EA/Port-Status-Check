@@ -1,0 +1,5 @@
+# Safe targets you can scan for learning purposes.
+# scanme.nmap.org is provided by the Nmap project specifically for testing.
+scanme.nmap.org
+127.0.0.1
+localhost
